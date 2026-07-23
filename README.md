@@ -1,1 +1,1 @@
-https:heligonkáry pre vas.github.io/moj–wbe/
+https:heligonkáry pre vas.github.io/moj–wbe/ 
